@@ -255,7 +255,7 @@ footer p{max-width:860px;margin-top:12px}
       <p class="lead" id="ask" style="margin-bottom:28px;color:#C9D6EA">Possibly not a fit for every floor. How many guests can your recovery room host at one time today?</p>
       <div class="cta-row">
         <a class="btn btn-primary btn-lg js-cta" data-loc="hero" href="#fit">Share your space <span class="arr">→</span></a>
-        <a class="btn btn-ghost js-watch" href="#film">Watch the film</a>
+        <a class="btn btn-ghost" href="#lounge">See the lounge</a>
       </div>
       <div class="micro"><span>Floor-plan fit from the CTN USA team</span><span>VH2 seats 2 · VH1 seats 1</span><span>Wellness and recovery support</span></div>
     </div>
@@ -272,20 +272,17 @@ footer p{max-width:860px;margin-top:12px}
   </div>
 </div>
 
-<section id="film">
+<section id="lounge">
   <div class="wrap">
     <div class="rv" style="text-align:center;margin-bottom:38px">
       <div class="eyebrow">The lounge</div>
       <h2>Two seats. <span class="grad">One session.</span></h2>
     </div>
-    <div class="video-box rv" id="vbox">
-      <video id="vid" preload="none" playsinline controls poster="assets/launch-poster.jpg" aria-label="OxyPro VH2 launch film">
-        <source src="assets/launch.mp4" type="video/mp4">
-      </video>
-      <button class="play" id="play" aria-label="Play the OxyPro VH2 film"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <p class="vid-cap">OxyPro VH2 · 49 seconds</p>
-    <div style="text-align:center;margin-top:34px" class="rv"><a class="btn btn-primary js-cta" data-loc="video" href="#fit">Share your space <span class="arr">→</span></a></div>
+    <figure class="rv" style="margin:0">
+      <img src="assets/scale.webp" alt="OxyPro VH2 two-seat mild hyperbaric chamber" width="1600" height="1200" style="width:100%;border-radius:22px;border:1px solid var(--line)">
+      <figcaption class="vid-cap">OxyPro VH2</figcaption>
+    </figure>
+    <div style="text-align:center;margin-top:34px" class="rv"><a class="btn btn-primary js-cta" data-loc="lounge" href="#fit">Share your space <span class="arr">→</span></a></div>
   </div>
 </section>
 
@@ -317,8 +314,8 @@ footer p{max-width:860px;margin-top:12px}
       <figure class="g5 rv"><img src="assets/walk.webp" alt="OxyPro VH2 in a bright reception space" loading="lazy" width="1000" height="1339"><figcaption>About 87 × 80 × 74 in</figcaption></figure>
     </div>
     <div class="gal" style="margin-top:14px">
-      <figure class="g6 rv"><img src="assets/multiseat.webp" alt="Larger multi-seat OxyPro chamber with additional recliners" loading="lazy" width="1400" height="1045"></figure>
-      <div class="g7 rv"><div class="eyebrow">The VH line</div><h3 style="font-size:24px;margin-bottom:10px">Two seats, or one.</h3><p style="color:var(--mute);font-size:15.5px;margin-bottom:18px">VH2 seats two. VH1 is the one-person chamber. If the room you have in mind is a specific shape, share the layout and the CTN USA team can look at fit.</p><a class="btn btn-ghost js-cta" data-loc="multiseat" href="#fit">Share the layout</a></div>
+      <figure class="g6 rv"><img src="assets/studio.webp" alt="OxyPro VH2 two-seat chamber" loading="lazy" width="1000" height="1490"><figcaption>OxyPro VH2</figcaption></figure>
+      <div class="g7 rv"><div class="eyebrow">The VH line</div><h3 style="font-size:24px;margin-bottom:10px">Two seats, or one.</h3><p style="color:var(--mute);font-size:15.5px;margin-bottom:18px">VH2 seats two. VH1 is the one-person chamber. If the room you have in mind is a specific shape, share the layout and the CTN USA team can look at fit.</p><a class="btn btn-ghost js-cta" data-loc="vhline" href="#fit">Share the layout</a></div>
     </div>
     <div style="text-align:center;margin-top:46px" class="rv"><a class="btn btn-primary btn-lg js-cta" data-loc="gallery" href="#fit">Share your space <span class="arr">→</span></a></div>
   </div>
@@ -350,7 +347,7 @@ footer p{max-width:860px;margin-top:12px}
           <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
           <div><label for="company">Company or household *</label><input id="company" name="company" required autocomplete="organization"></div>
           <div><label for="title">Role</label><input id="title" name="title" autocomplete="organization-title"></div>
-          <div class="full"><label for="facility">Where would it go? *</label><select id="facility" name="facility" required>
+          <div class="full"><label for="facility">Where would it go?</label><select id="facility" name="facility">
             <option value="">Select…</option>
             <option>Recovery club or studio</option>
             <option>Longevity center or spa</option>
@@ -367,12 +364,12 @@ footer p{max-width:860px;margin-top:12px}
           </select></div>
           <div><label for="qty">How many are you considering?</label><select id="qty" name="qty"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
           <div class="full"><label for="space">What does the space look like today?</label><textarea id="space" name="space" maxlength="1000" placeholder="Room size, ceiling, doorway, floor level, or how many people you hope to host at one time."></textarea></div>
-          <div class="full"><label for="street">Street address of the space *</label><input id="street" name="street" required autocomplete="address-line1" maxlength="120"></div>
-          <div><label for="city">City *</label><input id="city" name="city" required autocomplete="address-level2" maxlength="60"></div>
-          <div><label for="state">State *</label><input id="state" name="state" required autocomplete="address-level1" maxlength="2" placeholder="FL" style="text-transform:uppercase"></div>
-          <div class="full"><label for="zip">ZIP *</label><input id="zip" name="zip" required autocomplete="postal-code" inputmode="numeric" maxlength="10"></div>
+          <div class="full"><label for="street">Street address of the space</label><input id="street" name="street" autocomplete="address-line1" maxlength="120"></div>
+          <div><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" maxlength="60"></div>
+          <div><label for="state">State</label><input id="state" name="state" autocomplete="address-level1" maxlength="2" placeholder="FL" style="text-transform:uppercase"></div>
+          <div class="full"><label for="zip">ZIP</label><input id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="10"></div>
         </div>
-        <p class="hint">The address is so the team can look at floor-plan fit for that location.</p>
+        <p class="hint">Address is optional. Add it if you want the team to look at that location.</p>
         <label class="chk"><input type="checkbox" id="consent" required> <span>I agree CTN USA may email me about floor-plan fit for OxyPro. This is not a purchase. Wellness and recovery use only.</span></label>
         <div style="margin-top:18px">
           <button class="btn btn-primary" type="submit" id="submit">Send space details</button>
@@ -396,7 +393,6 @@ footer p{max-width:860px;margin-top:12px}
         <div><dt>Interior</dt><dd>Lounge-style</dd></div>
         <div><dt>Size (W × H × D)</dt><dd>87 × 80 × 74 in</dd></div>
         <div><dt>Weight</dt><dd>About 3,690 lb</dd></div>
-        <div><dt>Power</dt><dd>220/240 V</dd></div>
         <div><dt>Also in the line</dt><dd>VH1, one person, up to 1.5 ATA, about 2,150 lb, 75 × 78 × 37 in</dd></div>
       </dl>
     </div>
@@ -409,7 +405,6 @@ footer p{max-width:860px;margin-top:12px}
     <details class="rv"><summary>What is OxyPro VH2?</summary><p>A two-seat mild hyperbaric chamber with a lounge-style interior and an integrated oxygen generator (90–95% at 2 × 10 L/min). Pressure settings go up to 1.5 ATA. It is about 87 × 80 × 74 in and about 3,690 lb.</p></details>
     <details class="rv"><summary>Is there a one-person chamber?</summary><p>Yes. The VH line also includes the one-person VH1, up to 1.5 ATA, about 2,150 lb, 75 × 78 × 37 in. How many guests are you hoping to host at a time?</p></details>
     <details class="rv"><summary>What does the room need to hold?</summary><p>VH2 needs a footprint around 87 × 80 × 74 in and a floor that can take about 3,690 lb, plus a path to bring it in. VH1 is about 75 × 78 × 37 in and about 2,150 lb. Share the layout and the team can look at fit.</p></details>
-    <details class="rv"><summary>What power does it need?</summary><p>220/240 V. What does the room you have in mind look like?</p></details>
     <details class="rv"><summary>How much does it cost?</summary><p>Pricing is shared directly rather than posted, so it can fit the setup you have in mind. What does your space look like today?</p></details>
     <details class="rv"><summary>Where does support come from?</summary><p>OxyPro is engineered in Finland by Cryotech Nordic (CTN). CTN USA, in Jacksonville, FL, imports, distributes, and supports it across the Americas. Service, parts, and support are factory-direct from Jacksonville.</p></details>
     <details class="rv"><summary>Is this a wellness lounge or something else?</summary><p>OxyPro is general wellness and athletic recovery equipment. Anyone considering hyperbaric sessions should check with a qualified healthcare professional.</p></details>
@@ -486,13 +481,16 @@ footer p{max-width:860px;margin-top:12px}
     variant=(contentHint.indexOf("home")>=0||contentHint.indexOf("residential")>=0)?"B":"A";
   }
   ls("ctn_var",variant);
-  if(variant==="B" && !AUD[attr.aud]){
-    document.getElementById("h1").innerHTML='The recovery lounge <span class="grad">built for your space.</span>';
-    document.getElementById("sub").textContent="Now at home. Building a personal wellness space starts with a room, a layout, and a seat worth sitting in.";
-    var ask=document.getElementById("ask");
-    if(ask) ask.textContent="Possibly early days. What does the space you have in mind look like right now?";
-    var product=document.getElementById("product");
-    if(product) product.textContent="OxyPro VH2 is a two-seat mild hyperbaric chamber with a lounge-style interior and an integrated oxygen generator, engineered in Finland. The VH line also includes the one-person VH1.";
+  if(variant==="B"){
+    document.title="OxyPro VH2 | The Recovery Lounge Built for Your Space | CTN USA";
+    if(!AUD[attr.aud]){
+      document.getElementById("h1").innerHTML='The recovery lounge <span class="grad">built for your space.</span>';
+      document.getElementById("sub").textContent="Now at home. Building a personal wellness space starts with a room, a layout, and a seat worth sitting in.";
+      var ask=document.getElementById("ask");
+      if(ask) ask.textContent="Possibly early days. What does the space you have in mind look like right now?";
+      var product=document.getElementById("product");
+      if(product) product.textContent="OxyPro VH2 is a two-seat mild hyperbaric chamber with a lounge-style interior and an integrated oxygen generator, engineered in Finland. The VH line also includes the one-person VH1.";
+    }
   }
 
   function send(event,extra){
@@ -516,14 +514,6 @@ footer p{max-width:860px;margin-top:12px}
   [].forEach.call(document.querySelectorAll(".js-mail"),function(a){a.addEventListener("click",function(){send("email_click",{loc:a.getAttribute("data-loc")||"footer"})})});
   [].forEach.call(document.querySelectorAll("details"),function(d){d.addEventListener("toggle",function(){if(d.open)send("faq_open",{q:d.querySelector("summary").textContent.slice(0,60)})})});
 
-  // video
-  var vid=document.getElementById("vid"),box=document.getElementById("vbox"),played=false,half=false;
-  function startVid(){box.classList.add("playing");vid.play().catch(function(){})}
-  document.getElementById("play").addEventListener("click",startVid);
-  [].forEach.call(document.querySelectorAll(".js-watch"),function(a){a.addEventListener("click",function(){setTimeout(startVid,700)})});
-  vid.addEventListener("play",function(){box.classList.add("playing");if(!played){played=true;send("video_play")}});
-  vid.addEventListener("timeupdate",function(){if(!half&&vid.duration&&vid.currentTime/vid.duration>.5){half=true;send("video_50")}});
-
   // scroll depth + sticky bar
   var s50=false,s90=false,st=document.getElementById("sticky");
   function onScroll(){
@@ -546,12 +536,13 @@ footer p{max-width:860px;margin-top:12px}
       var parts=name.split(/\s+/);
       var first=parts[0]||"";
       var last=parts.slice(1).join(" ")||first;
+      var company=document.getElementById("company").value.trim();
       var interest=document.getElementById("interest").value;
       var notesUser=document.getElementById("space").value.trim();
       var isTest=/TEST\s*-\s*CTN Marketing/i.test(name+" "+notesUser)||q.get("test")==="1";
-      if(!name||!email||!document.getElementById("company").value.trim()||!document.getElementById("facility").value||!document.getElementById("consent").checked){
+      if(!name||!email||!company||!document.getElementById("consent").checked){
         msg.className="form-msg err";
-        msg.textContent="Please complete the required fields and the consent line.";
+        msg.textContent="Please add your name, email, and company or household, and the consent line.";
         return;
       }
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
@@ -559,10 +550,14 @@ footer p{max-width:860px;margin-top:12px}
         msg.textContent="Please enter an email address the team can reply to.";
         return;
       }
-      var addrOk=["street","city","state","zip"].every(function(id){return document.getElementById(id).value.trim()}) && /^\d{5}(-\d{4})?$/.test(document.getElementById("zip").value.trim()) && /^[A-Za-z]{2}$/.test(document.getElementById("state").value.trim());
-      if(!addrOk){
+      var street=document.getElementById("street").value.trim();
+      var city=document.getElementById("city").value.trim();
+      var state=document.getElementById("state").value.trim();
+      var zip=document.getElementById("zip").value.trim();
+      var anyAddr=street||city||state||zip;
+      if(anyAddr && !(street&&city&&state&&zip&&/^\d{5}(-\d{4})?$/.test(zip)&&/^[A-Za-z]{2}$/.test(state))){
         msg.className="form-msg err";
-        msg.textContent="Please enter the street, city, 2-letter state, and ZIP so the team can look at that location.";
+        msg.textContent="If you include an address, add the street, city, 2-letter state, and ZIP.";
         return;
       }
       var payload={
